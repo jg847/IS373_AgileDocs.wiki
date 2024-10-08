@@ -59,7 +59,8 @@ Written in simple list format directly related to the user story
 
 # Relationship
 ### Hierarchy
-Initiatives encompass multiple epics, which consists of user stories
-Structure helps maintain a clear path from strategic objectives down to actionable tasks
+* Initiatives encompass multiple epics, which consists of user stories
+* Structure helps maintain a clear path from strategic objectives down to actionable tasks
+* Acceptance criteria allows for the conditions of the user story to be complete and assessed 
 ### Agile Planning
 Using this hierarchy relationship enables teams to plan effectively. It allows teams to prioritize work and adapt to changes in user needs or end goals.
