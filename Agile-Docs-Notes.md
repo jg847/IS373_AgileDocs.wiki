@@ -41,7 +41,7 @@ Used in Agile methodologies to guide development and ensure user needs are met
 
 ***
 # Acceptance Criteria
-Specific conditions or requirements that a product o feature must meet to be considered complete and acceptable by users. They provide clear guidelines on what needs to be accomplished 
+Specific conditions or requirements that a product or user stories must meet to be considered complete and acceptable by users. They provide clear guidelines on what needs to be accomplished 
 ### Purpose
 * Ensure that all team members and users have a mutual understanding of what needs to be done for a user story or task
 * Clearly defines what is included or excluded from user stories
