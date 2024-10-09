@@ -1,5 +1,5 @@
 # Initiative: User Registration System
-The User Authentication System is designed to provide a secure, reliable, and user-friendly way for users to register and log in to the system. It involves several key components including user registration, login, password management, and security measures to ensure the integrity and privacy of user data.
+The User Registration System is designed to provide a secure, reliable, and user-friendly way for users to register and log in to the system. It involves several key components including user registration, login, password management, and security measures to ensure the integrity and privacy of user data.
 
 # Epic 1: User Registration
 Description: This epic focuses on implementing the ability for new users to create accounts by registering with the system.
