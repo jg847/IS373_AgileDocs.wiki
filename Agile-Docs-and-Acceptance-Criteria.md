@@ -1,6 +1,5 @@
 # Initiative: User Registration System
-The User Registration System is designed to provide a secure, reliable, and user-friendly way for users to register and log in to the system. It involves several key components including user registration, login, password management, and security measures to ensure the integrity and privacy of user data.
-
+The User Registration System is designed to provide a secure, reliable, and user-friendly way for users to register and log in to the system. It involves several key components including user registration, login, and password management
 # Epic 1: User Registration
 Description: This epic focuses on implementing the ability for new users to create accounts by registering with the system.
 
@@ -11,7 +10,7 @@ So that I can create a new account to access the platform.
 
 ## Acceptance Criteria:
 * The form should have fields for email, password, and password confirmation.
-* Password must meet security criteria: at least 8 characters, including one uppercase * letter, one number, and one special character.
+* Password must meet security criteria: at least 8 characters, including one uppercase letter, one number, and one special character.
 * The system should validate the email format and check that the email is not already registered.
 * The "Register" button should be disabled if any required fields are not filled out.
 * Upon successful registration, the system should send a confirmation email with a verification link.
